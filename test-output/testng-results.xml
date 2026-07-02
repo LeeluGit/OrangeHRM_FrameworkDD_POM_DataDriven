@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-16T17:37:13 IST" name="Default suite" finished-at="2026-02-16T17:37:43 IST" duration-ms="29626">
+    <groups>
+    </groups>
+    <test started-at="2026-02-16T17:37:13 IST" name="Default test" finished-at="2026-02-16T17:37:43 IST" duration-ms="29626">
+      <class name="OrangeHRM_TestCases.TC_001_LoginTestCase">
+        <test-method is-config="true" signature="setupExtentReport()[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:13 IST" name="setupExtentReport" finished-at="2026-02-16T17:37:13 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupExtentReport -->
+        <test-method is-config="true" signature="LanuchWebDriver()[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:14 IST" name="LanuchWebDriver" finished-at="2026-02-16T17:37:18 IST" duration-ms="4719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LanuchWebDriver -->
+        <test-method signature="login_OrangeHRM(java.lang.String,java.lang.String)[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:18 IST" name="login_OrangeHRM" data-provider="Excel" finished-at="2026-02-16T17:37:29 IST" duration-ms="10033" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Leelu]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Leelu@5A1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_OrangeHRM -->
+        <test-method is-config="true" signature="CloseWebDriver()[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:29 IST" name="CloseWebDriver" finished-at="2026-02-16T17:37:29 IST" duration-ms="855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseWebDriver -->
+        <test-method is-config="true" signature="LanuchWebDriver()[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:29 IST" name="LanuchWebDriver" finished-at="2026-02-16T17:37:33 IST" duration-ms="3290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LanuchWebDriver -->
+        <test-method signature="login_OrangeHRM(java.lang.String,java.lang.String)[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:33 IST" name="login_OrangeHRM" data-provider="Excel" finished-at="2026-02-16T17:37:43 IST" duration-ms="9861" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[LeeluSelenium]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Leelu@Selenium]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_OrangeHRM -->
+        <test-method is-config="true" signature="CloseWebDriver()[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:43 IST" name="CloseWebDriver" finished-at="2026-02-16T17:37:43 IST" duration-ms="292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseWebDriver -->
+        <test-method is-config="true" signature="flushExtentReport()[pri:0, instance:OrangeHRM_TestCases.TC_001_LoginTestCase@3bd418e4]" started-at="2026-02-16T17:37:43 IST" name="flushExtentReport" finished-at="2026-02-16T17:37:43 IST" duration-ms="408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushExtentReport -->
+      </class> <!-- OrangeHRM_TestCases.TC_001_LoginTestCase -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

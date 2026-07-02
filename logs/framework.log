@@ -1,0 +1,90 @@
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [TestNG] Running:
+  C:\Users\vloke\AppData\Local\Temp\testng-eclipse-1342045399\testng-customsuite.xml
+
+[2026-01-18 18:14:43] [org.testng.internal.Utils][info] INFO  - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+[2026-01-18 18:14:45] [BasePack.BaseClass][LanuchWebDriver] INFO  - -----Web Driver Lanuched Successfully-----
+[2026-01-18 18:14:51] [BasePack.BaseClass][enterUsername] INFO  - -----------login_username_id Element is located--------------
+[2026-01-18 18:14:56] [BasePack.BaseClass][enterPassword] INFO  - -----------login_password_id Element is located--------------
+[2026-01-18 18:15:03] [BasePack.BaseClass][Login] INFO  - -----------login_id Element is clicked--------------
+[2026-01-18 18:15:03] [BasePack.BaseClass][CloseWebDriver] INFO  - Web Driver is Closed Successfully
+[2026-01-18 18:15:04] [org.testng.internal.Utils][info] INFO  - [TestNG] Time taken by org.testng.reporters.jq.Main@659a2455: 91 ms
+[2026-01-18 18:15:04] [org.testng.internal.Utils][info] INFO  - [TestNG] Time taken by org.testng.reporters.FailedReporter@267517e4: 1 ms
+[2026-01-18 18:15:04] [org.testng.internal.Utils][info] INFO  - [TestNG] Time taken by org.testng.reporters.XMLReporter@4784013e: 17 ms
+[2026-01-18 18:15:04] [org.testng.internal.Utils][info] INFO  - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5cf87cfd: 6 ms
+[2026-01-18 18:15:04] [org.testng.internal.Utils][info] INFO  - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@ccd1bc3: 15 ms
+[2026-01-18 18:15:04] [org.testng.internal.Utils][info] INFO  - [TestNG] Time taken by org.testng.internal.ExitCodeListener@878537d: 0 ms
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [TestNG] Running:
+  C:\Users\vloke\AppData\Local\Temp\testng-eclipse-1659119532\testng-customsuite.xml
+
+[2026-01-18 18:24:46] [org.testng.internal.Utils][info] [INFO ] - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+[2026-01-18 18:24:47] [BasePack.BaseClass][LanuchWebDriver] [INFO ] - -----Web Driver Lanuched Successfully-----
+[2026-01-18 18:24:53] [BasePack.BaseClass][enterUsername] [INFO ] - -----------login_username_id Element is located--------------
+[2026-01-18 18:24:58] [BasePack.BaseClass][enterPassword] [INFO ] - -----------login_password_id Element is located--------------
+[2026-01-18 18:25:05] [BasePack.BaseClass][Login] [INFO ] - -----------login_id Element is clicked--------------
+[2026-01-18 18:25:05] [BasePack.BaseClass][CloseWebDriver] [INFO ] - Web Driver is Closed Successfully
+[2026-01-18 18:25:05] [org.testng.internal.Utils][info] [INFO ] - [TestNG] Time taken by org.testng.reporters.jq.Main@5b022357: 67 ms
+[2026-01-18 18:25:05] [org.testng.internal.Utils][info] [INFO ] - [TestNG] Time taken by org.testng.reporters.FailedReporter@6f8e0cee: 0 ms
+[2026-01-18 18:25:05] [org.testng.internal.Utils][info] [INFO ] - [TestNG] Time taken by org.testng.reporters.XMLReporter@6d4a65c6: 8 ms
+[2026-01-18 18:25:05] [org.testng.internal.Utils][info] [INFO ] - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@27b71f50: 8 ms
+[2026-01-18 18:25:05] [org.testng.internal.Utils][info] [INFO ] - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@29fc1a2b: 5 ms
+[2026-01-18 18:25:05] [org.testng.internal.Utils][info] [INFO ] - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4d0b0fd4: 0 ms
